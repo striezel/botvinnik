@@ -5,7 +5,7 @@ on: push
 jobs:
   alpine:
     runs-on: ubuntu-26.04
-    container: 'alpine:3.24'
+    container: 'alpine:3.25'
     steps:
       - name: Install and prepare Git
         run: |

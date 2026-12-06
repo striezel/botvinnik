@@ -6,7 +6,7 @@ jobs:
   alpine_arm:
     runs-on: ubuntu-26.04-arm
     container:
-      image: 'alpine:3.24'
+      image: 'alpine:3.25'
       # Needed for Monkey-patch step.
       volumes:
         - /tmp:/__e/node24
