@@ -80,6 +80,8 @@ jobs:
           export MSYSTEM=UCRT64
           cd "$GITHUB_WORKSPACE"/build
           # export USE_LOCAL_HTTPBIN=1
+
+          # Exclude potentially flaky test from this run.
           ctest -V -E Curly_PUT_with_predefined_body
 
           # Run potentially flaky test, but continue if it fails.
@@ -98,7 +100,11 @@ jobs:
         run: |
           export MSYSTEM=UCRT64
           cd "$GITHUB_WORKSPACE/build-static"
-          ctest -V
+          # Exclude potentially flaky test from this run.
+          ctest -V -E Curly_PUT_with_predefined_body
+
+          # Run potentially flaky test, but continue if it fails.
+          ctest -V -R Curly_PUT_with_predefined_body || echo "Curly test failed, but that is very likely a Httpbin problem. So continue anyway."
       - name: Collect build artifacts
         run: |
           export MSYSTEM=UCRT64
