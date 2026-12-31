@@ -4,7 +4,7 @@ _(Note: This changelog focuses on the major changes between the different
 versions. Therefore, it may not contain all changes. Especially smaller fixes or
 improvements may be omitted.)_
 
-## Version 0.?.? (2026-02-??)
+## Version 0.10.2 (2026-12-31)
 
 * __[maintenance]__
   The library that does the JSON parsing (simdjson) has been updated from
