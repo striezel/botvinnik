@@ -10,6 +10,12 @@ improvements may be omitted.)_
   The library that does the JSON parsing (simdjson) has been updated from
   version 4.2.4 to version 5.6.1.
 
+* __[maintenance]__
+  The third-party libraries which are compiled into the statically linked builds
+  are updated, too. For the Windows build that's whatever version was in the
+  MSYS2 repositories at the time of the build, and for the Linux builds that's
+  whatever Alpine 3.25 had at the same time.
+
 ## Version 0.10.1 (2026-01-31)
 
 * __[maintenance]__
